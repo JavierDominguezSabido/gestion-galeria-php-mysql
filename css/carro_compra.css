@@ -1,0 +1,184 @@
+  /* Carrito */     
+ .cart-container {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px #0002;
+  padding: 32px 24px;
+  max-width: 800px;
+  margin: 40px auto;
+  border: 1px solid #e0e0e0;
+}           
+
+.cart-header h2 {
+  font-weight: 700;
+  color: #222;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 16px;
+}
+
+.cart-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.cart-item img:hover {
+  transform: scale(1.07);
+  box-shadow: 0 2px 12px #0002;
+}
+
+.cart-actions {
+  display: flex;
+  justify-content: center; 
+  gap: 16px; 
+  margin-top: 24px;
+  flex-wrap: wrap; 
+}
+
+.cart-actions .btn {
+  min-width: 160px;
+  font-size: 1.1em;
+}
+
+.cart-summary {
+  font-size: 1.08em;
+}
+
+.cart-empty {
+  color: #bdbdbd;
+}
+
+.qty-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 1.2em;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.remove-btn {
+  font-size: 1.2em;
+  padding: 4px 10px;
+}
+
+/* Resumen de compra */
+.resumen-title {
+  text-align: center;
+  margin-bottom: 32px;
+  font-size: 2rem;
+  color: #222;
+}
+
+.resumen-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resumen-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #0001;
+  margin-bottom: 18px;
+  padding: 18px;
+}
+
+.resumen-item img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.resumen-info {
+  flex: 1;
+}
+
+.resumen-desc {
+  color: #888;
+  font-size: 0.95em;
+}
+
+.resumen-cantidad {
+  margin-top: 6px;
+  background: #f1f1f1;
+  border-radius: 6px;
+  padding: 2px 10px;
+  font-size: 0.95em;
+  display: inline-block;
+}
+
+.resumen-precio {
+  text-align: right;
+  min-width: 120px;
+}
+
+.resumen-unit {
+  font-weight: bold;
+  font-size: 1.1em;
+  display: block;
+}
+
+.resumen-subtotal {
+  color: #888;
+  font-size: 0.95em;
+  display: block;
+}
+
+.resumen-totales {
+  background: #f8f9fa;
+  padding: 18px 24px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px #0001;
+  margin-top: 32px;
+  font-size: 1.08em;
+}
+
+.resumen-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.resumen-total {
+  font-size: 1.2em;
+  font-weight: bold;
+}
+
+.resumen-volver {
+  text-align: center;
+  margin-top: 32px;
+}
+.btn-success{
+  padding: 10px;
+  background-color: var(--sde-color-pri);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn-outline-secondary{
+  padding: 10px;
+  background-color: var(--sde-color-pri);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+
+}

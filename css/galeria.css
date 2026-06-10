@@ -1,0 +1,223 @@
+.hero-galeria {
+  width: 100vw; /* ancho total viewport */
+  padding: var(--sde-padding-xl);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: 
+    linear-gradient(rgba(94, 63, 0, 0.4), rgba(107, 57, 0, 0.4)),
+    url(../assets/hero_fondo_1.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 200px; /* ⚠️ Muy importante: sin altura, el fondo no se verá */
+}
+
+.hero-galeria h1,
+.hero-galeria p {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6); /* sombra suave negra */
+}
+
+.hero-galeria h1 {
+  margin-bottom: 0.5rem;
+  font-size: var(--sde-font-xl);
+}
+
+.hero-galeria p {
+  font-size: var(--sde-font-m);
+}
+
+/* FILTROS GALERÍA RESPONSIVE Y MODERNOS */
+.filtros-galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: var(--sde-margin-m) var(--sde-margin-xxl);
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.filtros-galeria input,
+.filtros-galeria select {
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: all 0.2s ease-in-out;
+}
+
+.filtros-galeria input:focus,
+.filtros-galeria select:focus {
+  outline: none;
+  border-color: var(--sde-color-pri);
+  box-shadow: 0 0 0 2px rgba(94, 63, 0, 0.2);
+}
+
+.galeria-container-publica {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.imagen-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease;
+}
+
+.imagen-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.carrito{
+  margin: var(--sde-margin-m); /* Espaciado dentro de la tarjeta */
+}
+
+.paginacion {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.paginacion button {
+  padding: 0.5rem 1rem;
+  background-color: var(--sde-color-pri);
+  color: white;
+  border: none;
+  border-radius: var(--sde-radius-buttons);
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.paginacion button:hover {
+  background-color: var(--sde-color-sec);
+}
+
+.paginacion button.activo {
+  background-color: var(--sde-color-sec);
+  font-weight: bold;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.modal-imagen {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+  overflow: auto; /* scroll solo si necesario */
+  z-index: 9999;
+}
+
+.modal-contenido {
+  background: white;
+  border-radius: 8px;
+  max-width: 100%;
+  padding: 1.5rem;
+  position: relative;
+  overflow-y: auto; /* scroll interno si contenido alto */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Botón cerrar arriba derecha */
+.modal-contenido .exit {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  cursor: pointer;
+  width: 24px;  /* un poco más grande para mejor clic */
+  height: 24px;
+  z-index: 1000;
+}
+
+/* Imagen principal */
+.modal-contenido img:nth-of-type(2) {
+  max-width: 100%;  /* ocupar todo ancho posible dentro del modal */
+  max-height: 80vh; /* máximo alto para evitar scroll excesivo */
+  width: auto;
+  height: auto;
+  border-radius: var(--sde-radius-buttons);
+  margin: 20px 0;
+  display: block;
+}
+
+/* Texto y botones dentro del modal */
+.modal-contenido h1,
+.modal-contenido p,
+.modal-contenido button {
+  margin: 0.3rem 0;
+}
+
+/* TABLET (2 columnas, 2 filas) */
+@media (max-width: 1024px) {
+  .filtros-galeria {
+    grid-template-columns: repeat(2, 1fr);
+    margin: 1.5rem 1.5rem 1.5rem;
+  }
+  .galeria-container-publica {
+  margin: 1rem;
+  }
+}
+
+/* MOBILE (1 columna, 4 filas) */
+@media (max-width: 600px) {
+  .filtros-galeria {
+    grid-template-columns: 1fr;
+    margin: 1.5rem 1.5rem 1.5rem;
+  }
+  .galeria-container-publica {
+  margin: 1rem;
+  }
+}
+
+.paginacion-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.paginacion button.indicador {
+  background-color: #eee;
+  color: #333;
+  cursor: default;
+  font-weight: bold;
+}
+
+@media (max-width: 1024px) {
+  .paginacion-wrapper {
+    max-width: 90%;
+    justify-content: space-around;
+  }
+}
+
+@media (max-width: 600px) {
+  .paginacion-wrapper {
+    gap: 0.5rem;
+  }
+}

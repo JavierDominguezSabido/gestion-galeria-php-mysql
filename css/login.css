@@ -1,0 +1,36 @@
+.hidden {
+  display: none;
+}
+
+.form-container {
+  max-width: 400px;
+  margin: auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.auth-toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.auth-toggle button {
+  flex: 1;
+  margin: 0 5px;
+}
+
+.auth-section input,
+.auth-section select,
+.auth-section button {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .form-container {
+    padding: 1rem;
+  }
+}

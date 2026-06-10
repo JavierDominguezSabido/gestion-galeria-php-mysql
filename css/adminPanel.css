@@ -1,0 +1,222 @@
+.admin-panel {
+  max-width: 500px;
+  margin: 1rem auto;
+  padding: 1rem;
+  background-color: var(--sde-color-white);
+  border-radius: var(--sde-radius-primary);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.admin-panel h2 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: var(--sde-color-pri);
+  margin-bottom: 0.8rem;
+}
+
+.admin-panel p {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  color: var(--sde-color-black);
+}
+
+.admin-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.admin-actions button {
+  background-color: var(--sde-color-pri);
+  color: var(--sde-color-white);
+  border: none;
+  padding: 0.4rem 0.8rem;
+  border-radius: var(--sde-radius-buttons);
+  font-size: 0.85rem;
+  cursor: pointer;
+  flex: 1;
+  min-width: unset;
+}
+
+.admin-actions button:hover {
+  background-color: var(--sde-color-sec);
+}
+
+/* Contenedor general */
+#adminContent {
+  background-color: var(--sde-color-bc);
+  padding: 0.8rem;
+  border-radius: var(--sde-radius-secundary);
+  font-size: 0.85rem;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.05);
+}
+
+/* Tabla compacta */
+.admin-table,
+.admin-config-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--sde-color-white);
+  border-radius: 8px;
+  font-size: 0.85rem;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.admin-table th,
+.admin-config-table th,
+.admin-table td,
+.admin-config-table td {
+  padding: 0.5rem;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+.admin-table thead,
+.admin-config-table thead {
+  background-color: var(--sde-color-pri);
+  color: white;
+}
+
+.admin-table tbody tr:hover,
+.admin-config-table tbody tr:hover {
+  background-color: var(--sde-color-bc);
+  cursor: pointer;
+}
+
+.btn-edit,
+.btn-delete {
+  font-size: 0.7rem;
+  padding: 2px 4px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Configuración Inicio */
+.btnPreview {
+  padding: 0.3rem 0.6rem;
+  font-size: 0.75rem;
+  border-radius: 6px;
+  background-color: var(--sde-color-pri);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.btnPreview:hover {
+  background-color: var(--sde-color-sec);
+}
+
+/* Modal */
+#modalPreview {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#modalPreview > div {
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow: auto;
+  text-align: center;
+}
+
+#modalPreview img {
+  max-height: 300px;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+
+#modalPreview p {
+  font-size: 0.85rem;
+}
+
+#btnToggleSelect,
+#btnCerrarModal {
+  all:unset;
+  padding: 0.25rem 0.5rem;
+  font-size: 0.7rem;
+  margin: 0.3rem;
+  border: none;
+  border-radius: 4px;
+  background-color: var(--sde-color-pri);
+  color: white;
+  cursor: pointer;
+  text-align: center;
+}
+
+#btnToggleSelect:hover,
+#btnCerrarModal:hover {
+  background-color: var(--sde-color-sec);
+}
+
+/* Selección de imágenes */
+#seleccionadasContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px; 
+  margin-top: 1rem;
+}
+
+#seleccionadasContainer > div {
+  width: 80px;
+  position: relative;
+  text-align: center;
+  margin-bottom: 0.4rem;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+#seleccionadasContainer .img-seleccionada {
+  width: 100%;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+  margin: 0 auto;
+}
+
+#seleccionadasContainer .cerrar {
+  position: absolute;
+  top: 2px;
+  right: 4px;
+  background: red;
+  color: white;
+  border-radius: 50%;
+  font-size: 0.7rem;
+  padding: 0 5px;
+  cursor: pointer;
+}
+
+#seleccionadasContainer .autor-img {
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
+
+/* Botón "Guardar selección */
+#guardarSeleccion {
+  all: unset; 
+  font-size: 0.65rem;
+  padding: 0.3rem 0.6rem;
+  border-radius: 4px;
+  background-color: var(--sde-color-pri);
+  color: white;
+  cursor: pointer;
+  margin-top: 0.8rem;
+  display: inline-block;
+  border: none;
+}

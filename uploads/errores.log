@@ -1,0 +1,21 @@
+[27-May-2025 11:17:29 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt object is already closed in C:\xampp\htdocs\salita-de-estar\php\eliminar_usuario.php:71
+Stack trace:
+#0 C:\xampp\htdocs\salita-de-estar\php\eliminar_usuario.php(71): mysqli_stmt->close()
+#1 {main}
+  thrown in C:\xampp\htdocs\salita-de-estar\php\eliminar_usuario.php on line 71
+[27-May-2025 11:21:19 Europe/Berlin] PHP Fatal error:  Uncaught Error: mysqli_stmt object is already closed in C:\xampp\htdocs\salita-de-estar\php\eliminar_usuario.php:71
+Stack trace:
+#0 C:\xampp\htdocs\salita-de-estar\php\eliminar_usuario.php(71): mysqli_stmt->close()
+#1 {main}
+  thrown in C:\xampp\htdocs\salita-de-estar\php\eliminar_usuario.php on line 71
+[30-May-2025 19:06:53 Europe/Berlin] Error en fotografos-destacados.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'foto_perfil' in 'field list'
+[30-May-2025 19:06:53 Europe/Berlin] Error en obras-mas-vendidas.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.url_imagen' in 'field list'
+[30-May-2025 19:12:48 Europe/Berlin] Error en obras-mas-vendidas.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.url_imagen' in 'field list'
+[30-May-2025 19:12:48 Europe/Berlin] Error en fotografos-destacados.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'foto_perfil' in 'field list'
+[30-May-2025 19:13:30 Europe/Berlin] Error en obras-mas-vendidas.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.url_imagen' in 'field list'
+[30-May-2025 19:13:30 Europe/Berlin] Error en fotografos-destacados.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'foto_perfil' in 'field list'
+[30-May-2025 19:25:03 Europe/Berlin] Error en fotografos-destacados.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'foto_perfil' in 'field list'
+[30-May-2025 19:25:03 Europe/Berlin] Error en obras-mas-vendidas.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.url_imagen' in 'field list'
+[30-May-2025 19:30:25 Europe/Berlin] Error en fotografos-destacados.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'foto_perfil' in 'field list'
+[30-May-2025 19:30:25 Europe/Berlin] Error en obras-mas-vendidas.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.url_imagen' in 'field list'
+[30-May-2025 19:31:40 Europe/Berlin] Error en obras-mas-vendidas.php: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'f.url_imagen' in 'field list'

@@ -1,0 +1,61 @@
+.hero {
+  position: relative;
+  width: 100vw;
+  height: 900px;
+  background-image: url('../assets/home.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+  z-index: 0;
+}
+
+.hero-content {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 2rem 3rem;
+  border-radius: 8px;
+  z-index: 1;
+}
+
+#inicioCarrusel {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 1rem;
+}
+
+.imagen-carrusel {
+  margin-top:50px;
+  margin-bottom: 50px;
+  width: 300px;
+  text-align: center;
+}
+
+.imagen-carrusel img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.imagen-carrusel p {
+  margin-top: 8px;
+  font-style: italic;
+}
+
+.titulo-carrusel {
+  margin-top: 80px;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+}
+

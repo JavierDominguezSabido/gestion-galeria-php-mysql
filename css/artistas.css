@@ -1,0 +1,300 @@
+/* Vista principal del perfil */
+.perfil-container {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: var(--sde-padding-m);
+  background-color: var(--sde-color-white);
+  border-radius: var(--sde-radius-primary);
+}
+
+.perfil-container h2 {
+  font-size: var(--sde-font-xl);
+  font-weight: bold;
+  color: var(--sde-color-pri);
+  margin-bottom: var(--sde-margin-m);
+}
+
+.perfil-container p {
+  margin: var(--sde-margin-xs) 0;
+}
+
+.perfil-container form {
+  margin-top: var(--sde-margin-m);
+}
+
+.perfil-container form div {
+  margin-bottom: var(--sde-margin-s);
+}
+
+.perfil-container label {
+  display: block;
+  margin-bottom: var(--sde-margin-xs);
+  font-size: var(--sde-font-m);
+  font-weight: bold;
+  color: var(--sde-color-black);
+}
+
+.perfil-container input[type="text"],
+.perfil-container input[type="email"],
+.perfil-container input[type="file"],
+.perfil-container input[type="number"] {
+  width: 100%;
+  padding: var(--sde-padding-s);
+  font-size: var(--sde-font-m);
+  border-radius: var(--sde-radius-buttons);
+  border: 1px solid var(--sde-color-black);
+  background-color: var(--sde-color-white);
+  color: var(--sde-color-black);
+}
+
+.perfil-container button#editarPerfilBtn,
+.perfil-container button#subirImagenesBtn {
+  background-color: var(--sde-color-pri);
+  color: var(--sde-color-white);
+  border: none;
+  padding: var(--sde-padding-s) var(--sde-padding-m); 
+  margin-top: var(--sde-margin-m);
+  margin-right: var(--sde-margin-s); 
+  cursor: pointer;
+  border-radius: var(--sde-radius-buttons);
+  font-size: var(--sde-font-m); 
+  transition: background-color 0.3s ease;
+}
+
+.perfil-container button#editarPerfilBtn:hover,
+.perfil-container button#subirImagenesBtn:hover {
+  background-color: var(--sde-color-sec); 
+}
+
+#imagenPerfil {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin-top: var(--sde-margin-s);
+}
+
+/* Vista de edición de perfil */
+.editPerfilBackground {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items:  flex-start;
+  overflow-y: auto; 
+  padding: 2rem 1rem;
+  z-index: 1000;
+}
+
+.editPerfilDiv img#preview {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-top: var(--sde-margin-s);
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.editPerfilDiv {
+  background-color: var(--sde-color-white);
+  padding: var(--sde-padding-l);
+  border-radius: var(--sde-radius-primary);
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  margin: 0 auto;
+}
+
+.editPerfilDiv h3 {
+  font-size: var(--sde-font-xl);
+  color: var(--sde-color-pri);
+  margin-bottom: var(--sde-margin-m);
+}
+
+.editPerfilDiv label {
+  display: block;
+  margin-bottom: var(--sde-margin-xs);
+  font-size: var(--sde-font-m);
+  font-weight: bold;
+  color: var(--sde-color-black);
+}
+
+.editPerfilDiv input[type="text"],
+.editPerfilDiv input[type="email"],
+.editPerfilDiv input[type="file"] {
+  display: block;
+  width: 100%;
+  margin-bottom: var(--sde-margin-s);
+  font-size: var(--sde-font-m);
+}
+
+.editPerfilDiv button[type="submit"] {
+  background-color: var(--sde-color-sec);
+  color: var(--sde-color-white);
+  border: none;
+  padding: var(--sde-padding-s) var(--sde-padding-m);
+  margin-top: var(--sde-margin-m);
+  cursor: pointer;
+  border-radius: var(--sde-radius-buttons);
+  font-size: var(--sde-font-m);
+  transition: background-color 0.3s ease;
+}
+
+.editPerfilDiv button[type="submit"]:hover {
+  background-color: var(--sde-color-pri);
+}
+
+.editPerfilDiv .exit {
+  position: absolute;
+  top: var(--sde-margin-s);
+  right: var(--sde-margin-s);
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+/* Vista de subida de imagenes */
+.subirImagenDiv {
+  background-color: var(--sde-color-white);
+  padding: var(--sde-padding-l);
+  border-radius: var(--sde-radius-primary);
+  max-width: 400px;
+  width: 90%;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  margin: 0 auto;
+}
+
+.subirImagenDiv h3 {
+  font-size: var(--sde-font-xl);
+  color: var(--sde-color-pri);
+  margin-bottom: var(--sde-margin-m);
+}
+
+.subirImagenDiv label {
+  display: block;
+  margin-bottom: var(--sde-margin-xs);
+  font-size: var(--sde-font-m);
+  font-weight: bold;
+  color: var(--sde-color-black);
+}
+
+.subirImagenDiv input[type="file"],
+.subirImagenDiv input[type="text"] {
+  display: block;
+  width: 100%;
+  margin-bottom: var(--sde-margin-s);
+  font-size: var(--sde-font-m);
+}
+
+.subirImagenDiv button {
+  background-color: var(--sde-color-sec);
+  color: var(--sde-color-white);
+  border: none;
+  padding: var(--sde-padding-s) var(--sde-padding-m);
+  cursor: pointer;
+  border-radius: var(--sde-radius-buttons);
+  transition: background-color 0.3s ease;
+}
+
+.subirImagenDiv button:hover {
+  background-color: var(--sde-color-pri);
+}
+
+.subirImagenDiv .exit {
+  position: absolute;
+  top: var(--sde-margin-s);
+  right: var(--sde-margin-s);
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+}
+
+/* Galería de imágenes */
+.galeria {
+  padding: var(--sde-padding-m);
+  
+}
+
+.galeria h3 {
+  text-align: left;
+  font-size: var(--sde-font-l);
+  font-weight: bold;
+  color: var(--sde-color-pri);
+  margin-bottom: var(--sde-margin-l);
+}
+
+.uploaded-images {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sde-margin-s);
+  margin-top: var(--sde-margin-s);
+}
+
+.obra {
+  background-color: var(--sde-color-white);
+  border-radius: var(--sde-radius-buttons);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  padding: var(--sde-padding-s);
+  width: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.obra img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--sde-radius-buttons);
+}
+
+.obra p {
+  margin: 5px 0;
+  text-align: center;
+}
+
+.obra button {
+  margin-top: 5px;
+  padding: var(--sde-padding-xs) var(--sde-padding-s);
+  border: none;
+  border-radius: var(--sde-radius-buttons);
+  background-color: var(--sde-color-sec);
+  color: var(--sde-color-white);
+  cursor: pointer;
+  font-size: var(--sde-font-s);
+}
+
+.obra button:hover {
+  background-color: var(--sde-color-pri);
+}
+
+@media (max-width: 600px) {
+  .editPerfilDiv {
+    width: 100%;
+    max-width: none;
+    border-radius: 0;
+    padding: var(--sde-padding-m);
+    box-shadow: none;
+    min-height: 100vh; 
+  }
+
+  .editPerfilBackground {
+    padding: 1rem 0.5rem;
+    align-items: flex-start;
+  }
+
+  .editPerfilDiv .exit {
+    top: 1rem;
+    right: 1rem;
+    width: 30px;
+    height: 30px;
+    font-size: 1.5rem;
+  }
+}
